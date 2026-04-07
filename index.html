@@ -1,0 +1,223 @@
+  <!DOCTYPE html>  <html lang="fr">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Devoir HTML CSS - Éducation</title>  
+    <style>  
+        body {  
+             font-family: 'Poppins', sans-serif;
+             background: linear-gradient(to right, #f0f8ff, #e0ffe0);
+             
+              color: #000000;
+              margin: 0;
+              padding: 0;
+              width: 200%;
+              } 
+              section {
+                      width: 100%;
+                      }
+                    
+                            
+                             
+          header {  
+        text-align: center; 
+        background-color: #008000;  
+        color: white ;  
+        padding: 40px 0px;  
+    }  
+
+    /* Noms défilants */  
+    .marquee {  
+        overflow: hidden;  
+        white-space: nowrap;  
+        box-sizing: border-box;  
+        animation: marquee 8s linear infinite;  
+        font-size: 1.8em;  
+        font-weight: bold;  
+    }  
+
+    @keyframes marquee {  
+        0% { transform: translateX(100%); }  
+        100% { transform: translateX(-100%); }  
+    }  
+
+    /* Galerie */  
+    .gallery {  
+        display: flex;  
+        justify-content: center;  
+        flex-wrap: wrap;  
+        gap: 20px;  
+        margin: 20px 0;  
+    }  
+
+    .gallery img {  
+        width: 230px;  
+        height: auto;  
+        border-radius: 15px;  
+        border: 4px solid #008000;  
+        transition: transform 0.3s, border-color 0.3s;  
+    }  
+
+    .gallery img:hover {  
+        transform: scale(1.1);  
+        border-color: #e0ffe0;  
+    }  
+
+    /* Texte éducation */  
+    .texte-education {  
+        width: 75%;  
+        margin: 20px auto;  
+        text-align: justify;  
+        line-height: 1.7;  
+        background-color: #e0ffe0;  
+        padding: 25px;  
+        border-radius: 10px;  
+        box-shadow: 0 0 12px rgba(0,0,0,0.1);  
+    }  
+
+    /* Tableau */  
+    table {  
+        width: 75%;  
+        margin: 50px auto;  
+        border-collapse: collapse;  
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);  
+    }  
+
+    table, th, td {  
+        border: 5px solid #228B22;  
+        
+    }  
+
+    th, td {  
+        padding: 12px;  
+        text-align: center;  
+    }  
+
+    th {  
+        background-color: #008000;  
+        color: white;  
+    }  
+
+    /* Formulaire */  
+    .contact-form {  
+        width: 70%;  
+        margin: 30px auto 50px auto;  
+        background-color: #e0ffe0;  
+        padding: 30px;  
+        border-radius: 12px;  
+        box-shadow: 0 0 12px rgba(0,0,0,0.1);  
+    }  
+
+    .contact-form input, .contact-form textarea {  
+        width: 70%;  
+        padding: 10px;  
+        margin: 10px 0;  
+        border-radius: 12px;  
+        border: 1px solid #004080;  
+    }  
+
+    .contact-form button {  
+        background-color: #008000;  
+        color: white;  
+        padding: 12px 25px;  
+        border: none;  
+        border-radius: 7px;  
+        cursor: pointer;  
+        font-size: 1em;  
+    }  
+
+    .contact-form button:hover {  
+        background-color: #e0ffe0;  
+    }  
+
+    h2 {  
+        text-align: center;  
+        color: #008000;  
+    }  
+</style>
+
+</head>  
+<body>  <header>
+    <div class="marquee">Maceus Rudgi-Altema Minourah-Joseph Johana-Maxime Djinie-Simon Clauna</div>  
+</header>  
+
+<!-- Galerie photos -->  
+<section class="gallery">  
+    <img src="photo.jpg" >
+    <img src="photo1.jpg"> 
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+    <img src="photo4.jpg">
+</section>  
+
+<!-- Texte éducation -->  
+<section class="texte-education">  
+    <h2>L'Éducation : La Clé du Développement Humain</h2>  
+    <p><strong>Introduction :</strong> L’éducation est l’un des piliers fondamentaux de toute société. Elle permet à l’individu de développer ses connaissances, ses compétences, et sa compréhension du monde. Une société sans éducation est condamnée à stagner, car elle ne peut transmettre ni savoirs ni valeurs. De nos jours, l’éducation ne se limite pas uniquement aux salles de classe, elle inclut également la formation civique, morale et sociale. Elle façonne la personnalité, l’esprit critique et la capacité à prendre des décisions éclairées.</p>  
+      
+    <p><strong>Développement :</strong> L’éducation joue un rôle essentiel dans le développement personnel et professionnel. Elle favorise l’ouverture d’esprit, la créativité, et la pensée critique. Dans le cadre scolaire, elle permet aux élèves de découvrir différents domaines et de choisir une voie adaptée à leurs aptitudes et passions. Les enseignants, en tant que guides, transmettent non seulement des connaissances mais également des valeurs telles que le respect, la discipline et l’empathie. De plus, l’éducation contribue à l’égalité des chances, offrant à chacun la possibilité de réussir malgré son milieu social.</p>  
+      
+    <p>L’éducation ne se limite pas aux aspects académiques. Elle inclut également l’apprentissage social et émotionnel, qui est indispensable pour la vie en société. Les élèves apprennent à travailler en équipe, à communiquer efficacement, et à résoudre des conflits de manière constructive. L’éducation physique et sportive, ainsi que les activités culturelles, permettent de développer des compétences complémentaires et de maintenir un équilibre sain entre le corps et l’esprit. Les technologies modernes offrent de nouvelles opportunités d’apprentissage, mais exigent également une éducation numérique responsable.</p>  
+      
+    <p>Enfin, l’éducation est un facteur clé dans le développement économique et social des nations. Une population instruite est plus apte à innover, à participer activement à la vie politique et à contribuer au progrès de la société. Elle réduit la pauvreté, améliore la santé publique et renforce la cohésion sociale. Chaque investissement dans l’éducation est donc un investissement dans l’avenir de l’humanité.</p>  
+      
+    <p><strong>Conclusion :</strong> En somme, l’éducation est bien plus qu’un simple transfert de connaissances. C’est un processus global qui prépare les individus à vivre pleinement dans la société et à contribuer à son progrès. Une éducation de qualité permet de construire une société plus juste, plus solidaire et plus prospère. Il est donc impératif de valoriser et de renforcer les systèmes éducatifs pour garantir un avenir meilleur à tous.</p>  
+</section>  
+
+<!-- Tableau informations -->  
+<section>  
+    <table>  
+        <tr>  
+            <th>Nom</th>  
+            <th>Prénom</th>  
+            <th>Date de naissance</th>  
+            <th>Classe</th>  
+        </tr>  
+        <tr>  
+            <td>MACEUS</td>  
+            <td>Rudgi</td>  
+            <td>01/02/2009</td>  
+            <td>NSII-B</td>  
+        </tr>  
+        <tr>  
+            <td>ALTEMA</td>  
+            <td>Minourah</td>  
+            <td>12/10/2008</td>  
+            <td>NSII-B</td>  
+        </tr>
+        <tr>
+                <td>JOSEPH</td>
+                <td>Johana</td>
+                <td>05/05/2008</td>
+                <td>NSII-B</td>
+            </tr>
+            <tr>
+                <td>MAXIME</td>
+                <td>Djinie</td>
+                <td>23/03/2009</td>
+                <td>NSII-B</td>
+            </tr>
+            <tr>
+                <td>SIMON</td>
+                <td>Clauna</td>
+                <td>15/07/2008</td>
+                <td>NSII-B</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Formulaire de contact -->
+    <section class="contact-form">
+        <h2>Contactez-moi</h2>
+        <form>
+            <input type="text" name="nom" placeholder="Nom" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="date" name="date" placeholder="date" required>
+            <textarea name="message" placeholder="Votre message" rows="5" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+</body>
+</html>
+        
